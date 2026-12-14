@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Yousef R. A. Al Khateeb | Data &amp; Information Management · PHP &amp; Laravel</title>
-<meta name="description" content="Yousef R. A. Al Khateeb — Data Administrator and Computer Systems Engineer in Gaza. Beneficiary data, Excel reporting and data cleaning, plus web systems in PHP, Laravel and MySQL.">
+<title>Yousef R. A. Al Khateeb | Data &amp; Information Management · Full-Stack Web</title>
+<meta name="description" content="Yousef R. A. Al Khateeb — Data Administrator and Computer Systems Engineer in Gaza. Beneficiary data, Excel reporting and data cleaning, plus full-stack web systems in TypeScript, React, Node.js, PHP and Laravel.">
 <style>
   :root{
     --bg:#0b1220;
@@ -279,20 +279,20 @@
         <div class="tags">
           <span class="tag hot">PHP</span><span class="tag hot">Laravel Framework</span><span class="tag hot">MySQL</span>
           <span class="tag">Database Design (DBMS)</span><span class="tag">MVC Architecture</span>
-          <span class="tag">Authentication &amp; Roles</span><span class="tag">Python (Fundamentals)</span>
+          <span class="tag">Authentication &amp; Roles</span><span class="tag hot">Node.js &amp; Express</span><span class="tag">Prisma ORM</span><span class="tag">REST APIs</span><span class="tag">Python (Fundamentals)</span>
         </div>
       </div>
       <div class="card sk rv">
         <h3>&lt;tools &amp; it /&gt;</h3>
         <div class="tags">
-          <span class="tag">Git / GitHub</span><span class="tag">Computer Networks</span><span class="tag">System Maintenance</span>
+          <span class="tag">Git / GitHub</span><span class="tag">AI / LLM APIs (Gemini)</span><span class="tag">Computer Networks</span><span class="tag">System Maintenance</span>
           <span class="tag">Server Administration (Basics)</span><span class="tag">Troubleshooting</span><span class="tag">Microsoft Office (ICDL)</span>
         </div>
       </div>
       <div class="card sk rv">
         <h3>&lt;front-end /&gt;</h3>
         <div class="tags">
-          <span class="tag">JavaScript</span><span class="tag">HTML5</span><span class="tag">CSS3</span>
+          <span class="tag hot">TypeScript</span><span class="tag hot">React</span><span class="tag">Tailwind CSS</span><span class="tag">JavaScript</span><span class="tag">HTML5</span><span class="tag">CSS3</span>
           <span class="tag">Bootstrap 5</span><span class="tag">Responsive UI</span>
         </div>
       </div>
@@ -336,7 +336,64 @@
 
     <div class="proj proj-feat rv">
       <div class="tx">
-        <span class="badge">★ LATEST RELEASE — V1.0</span>
+        <span class="badge">★ NEW — 2026</span>
+        <h3>Iwaa — Shelter &amp; Aid Management Platform</h3>
+        <div class="meta">11/2026 · TypeScript · React · Node.js · Prisma</div>
+        <p>Built from my daily work as data administrator for about 1,000 displaced families in five camps. A multi-organisation platform that maps shelters on satellite imagery, scores family vulnerability and documents every aid delivery.</p>
+        <ul class="feat-l">
+          <li><b>Live satellite maps</b> of camps, sections and every family's tent, with a vulnerability heat-map</li>
+          <li><b>Fair distribution</b> — eligibility rules, auto-ranked candidates and a rule that stops the same aid reaching a family twice</li>
+          <li><b>Proof of delivery</b> with QR tent labels and offline field delivery that syncs later</li>
+          <li><b>Server-enforced scoping</b> — 7 roles, each seeing only its own camps (38 models, 35 API route modules)</li>
+        </ul>
+        <div class="tags">
+          <span class="tag hot">TypeScript</span><span class="tag hot">React 19</span><span class="tag hot">Node.js</span>
+          <span class="tag">Express 5</span><span class="tag">Prisma</span><span class="tag">MariaDB</span><span class="tag">Leaflet</span><span class="tag">PWA</span>
+        </div>
+        <p style="margin:16px 0 0"><a href="https://github.com/yousefrajab/Iwaa" target="_blank" rel="noopener">Source code on GitHub →</a></p>
+      </div>
+      <div class="vis">
+        <div class="codebox"><span class="c">// vulnerability index</span>
+score = f(children&lt;2,
+          pregnancy,
+          disability,
+          familySize)
+<span class="c">// same rule on API + web</span>
+packages/shared</div>
+      </div>
+    </div>
+
+    <div class="proj proj-feat rv">
+      <div class="tx">
+        <span class="badge">★ NEW — 2026</span>
+        <h3>Balligh — AI-Assisted Civic Issue Reporting</h3>
+        <div class="meta">11/2026 · TypeScript · React · Node.js · Gemini</div>
+        <p>Residents photograph a neighbourhood or camp hazard; Gemini drafts the description and suggests category and severity, and the report is routed by priority to the responsible organisation, with duplicate detection and a privacy-blurred public map.</p>
+        <ul class="feat-l">
+          <li><b>AI classification</b> with quota-aware retries, duplicate scoring and reply suggestions</li>
+          <li><b>Security-first</b> — TOTP 2FA, scrypt hashing, server-side session revocation, audit log</li>
+          <li><b>Offline PWA</b> — reports saved on the device and sent when the signal returns</li>
+          <li><b>Built-in research experiment</b> measuring whether text improves image-classification accuracy (29 test files + Playwright e2e)</li>
+        </ul>
+        <div class="tags">
+          <span class="tag hot">TypeScript</span><span class="tag hot">React 19</span><span class="tag hot">Node.js</span>
+          <span class="tag">Express 5</span><span class="tag">Prisma</span><span class="tag">MySQL</span><span class="tag">Gemini API</span><span class="tag">Leaflet</span>
+        </div>
+        <p style="margin:16px 0 0"><a href="https://github.com/yousefrajab/Balligh" target="_blank" rel="noopener">Source code on GitHub →</a></p>
+      </div>
+      <div class="vis">
+        <div class="codebox"><span class="c">// report lifecycle</span>
+photo → Gemini draft
+  → priority + duplicates
+  → reviewer chat
+  → resolved
+<span class="c">// public map: blurred</span></div>
+      </div>
+    </div>
+
+    <div class="proj proj-feat rv">
+      <div class="tx">
+        <span class="badge">V1.0 RELEASE</span>
         <h3>ReliefFlow — Humanitarian Logistics &amp; Supply Chain Platform</h3>
         <div class="meta">12/2025 – 02/2026 · v1.0 released 07/2026 · PHP · Laravel · MySQL</div>
         <p>A full-stack platform that models real-world humanitarian aid distribution — inspired by the operational
@@ -374,15 +431,15 @@ stock &lt; threshold
            medical history tracking, secure doctor/user authentication, and automated reporting —
            designed, built, and documented end-to-end (33 commits on GitHub).</p>
         <div class="tags">
-          <span class="tag hot">PHP</span><span class="tag hot">Laravel</span><span class="tag hot">MySQL</span>
-          <span class="tag">JavaScript</span><span class="tag">Bootstrap</span>
+          <span class="tag hot">PHP</span><span class="tag hot">Laravel 12</span><span class="tag hot">MySQL</span>
+          <span class="tag">Livewire</span><span class="tag">JavaScript</span><span class="tag">Bootstrap</span>
         </div>
         <p style="margin:14px 0 0"><a href="https://github.com/yousefrajab/Hospital_Sys" target="_blank" rel="noopener">Source code on GitHub →</a></p>
       </div>
       <div class="card proj rv">
         <h3>Why these projects matter</h3>
         <div class="meta">Real systems · Real data · Real constraints</div>
-        <p>Both systems were built from scratch — database modeling, business logic, authentication
+        <p>These systems were built from scratch — database modeling, business logic, authentication
            and role management — following Software Engineering practices from my academic background.</p>
         <ul class="feat-l">
           <li>Database-first design in MySQL</li>
@@ -396,7 +453,7 @@ stock &lt; threshold
     <div class="more-p rv">
       <h3 style="font-family:var(--mono);color:var(--acc);font-size:.95rem;margin-bottom:12px">// more on GitHub</h3>
       <div class="more-g">
-        <a class="mini" href="https://github.com/yousefrajab/Green-logistics" target="_blank" rel="noopener"><b>Green-logistics</b><small>Laravel · Blade · active</small></a>
+        <a class="mini" href="https://github.com/yousefrajab/Green-logistics" target="_blank" rel="noopener"><b>Green-logistics</b><small>Laravel 12 · food-saving chain (Jood)</small></a>
         <a class="mini" href="https://github.com/yousefrajab/page-summarizer" target="_blank" rel="noopener"><b>Page-Summarizer</b><small>JavaScript</small></a>
         <a class="mini" href="https://github.com/yousefrajab/OnlineShop" target="_blank" rel="noopener"><b>OnlineShop</b><small>Java</small></a>
       </div>
